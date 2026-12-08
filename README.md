@@ -74,6 +74,7 @@ Alphabetical. Each entry shows the custody model, card type, where it is availab
 - [Grey Card](https://sweepbase.net/cards/grey-card) - Custodial, virtual only, Multi-region, Visa Prepaid. [Official site](https://grey.co/cards)
 - [Holyheld Card](https://sweepbase.net/cards/holyheld-card) - Self-custody, virtual + physical, 30 EEA countries, up to 1% cashback, Mastercard Debit. [Official site](https://holyheld.com/)
 - [Hyperbeat Card](https://sweepbase.net/cards/hyperbeat-card) - Self-custody, virtual + physical, Multi-region, up to 1% cashback (paid in WHYPE), Visa Signature. [Official site](https://hyperbeat.org/)
+- [IMBA Wallet Card](https://imbawallet.com/) - Custodial, virtual only, Multi-region (excl. US/EU), Apple Pay & Google Pay, USDT (TRC-20/TON)/TON/BTC funding via Web & Telegram Mini App, Visa + Mastercard. [Official site](https://imbawallet.com/)
 - [Jupiter Card](https://sweepbase.net/cards/jupiter-card) - Hybrid custody, virtual + physical, Multi-region, 2% base cashback (4% via referrals), Visa. [Official site](https://landing.global.jup.ag/)
 - [Kardpay Card](https://sweepbase.net/cards/kardpay-card) - Custodial, virtual only, 180+ countries, Mastercard. [Official site](https://www.kardpay.app/)
 - [Karta Card](https://sweepbase.net/cards/karta-card) - Custodial, virtual only, Visa Signature. [Official site](https://karta.io/)
